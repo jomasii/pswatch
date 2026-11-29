@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-11-29T14:56:10.859392+00:00",
- "runs": 134,
+ "fetched_at": "2026-11-29T20:56:56.040037+00:00",
+ "runs": 135,
  "offers": [
   {
    "model": "slim_digital",
-   "price": "4369.0",
+   "price": "5654.0",
    "url": "https://www.mercadolivre.com.br/console-playstation-5-slim-digital-pacote-astro-bot-e-gran-turismo-7-branco/p/MLB57081243",
    "bundle": true,
    "title": "Console PlayStation 5 Slim Digital - Pacote Astro Bot e Gran Turismo 7 - Branco",
@@ -12,23 +12,7 @@
   },
   {
    "model": "slim_digital",
-   "price": "4900.0",
-   "url": "https://www.mercadolivre.com.br/console-playstation-5-slim-edicao-digital-825-gb/p/MLB54963150",
-   "bundle": false,
-   "title": "Console PlayStation 5 Slim Edição Digital 825 GB",
-   "promo": ""
-  },
-  {
-   "model": "slim_disc",
-   "price": "6950.0",
-   "url": "https://www.mercadolivre.com.br/console-sony-playstation-5-edicao-slim-disk-1tb-branco/p/MLB52897777",
-   "bundle": false,
-   "title": "Console Sony Playstation 5 Edição Slim Disk 1tb Branco",
-   "promo": ""
-  },
-  {
-   "model": "slim_digital",
-   "price": "5800.0",
+   "price": "5675.0",
    "url": "https://www.mercadolivre.com.br/console-playstation-5-slim-edicao-digital-825-gb-branco-sony/p/MLB29001054",
    "bundle": false,
    "title": "Console PlayStation® 5 Slim Edição Digital 825 GB Branco - Sony",
