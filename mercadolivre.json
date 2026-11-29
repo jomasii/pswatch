@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-11-29T02:55:36.164906+00:00",
- "runs": 132,
+ "fetched_at": "2026-11-29T08:55:52.870195+00:00",
+ "runs": 133,
  "offers": [
   {
    "model": "slim_digital",
@@ -12,7 +12,7 @@
   },
   {
    "model": "slim_disc",
-   "price": "6899.0",
+   "price": "6950.0",
    "url": "https://www.mercadolivre.com.br/console-sony-playstation-5-edicao-slim-disk-1tb-branco/p/MLB52897777",
    "bundle": false,
    "title": "Console Sony Playstation 5 Edição Slim Disk 1tb Branco",
@@ -32,14 +32,6 @@
    "url": "https://www.mercadolivre.com.br/playstation-5-edicao-digital-825-gb-slim-novo-lacrado/p/MLB35925111",
    "bundle": false,
    "title": "PlayStation 5 Edição Digital 825 GB Slim Novo Lacrado",
-   "promo": ""
-  },
-  {
-   "model": "slim_digital",
-   "price": "6167.0",
-   "url": "https://www.mercadolivre.com.br/sony-playstation-5-slim-cfi-2015b-825gb-digital-cor-branco-2023/p/MLB37340047",
-   "bundle": false,
-   "title": "Sony PlayStation 5 Slim CFI-2015B 825GB Digital cor branco 2023",
    "promo": ""
   }
  ],
