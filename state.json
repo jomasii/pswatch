@@ -49,7 +49,7 @@
    "alerted": false
   },
   "buscape:console-playstation-5-slim-1tb-sony-4k-hdr": {
-   "failing_since": "2026-11-29T07:21:09.533473+00:00",
+   "failing_since": null,
    "alerted": false
   },
   "buscape:console-playstation-5-slim-825gb-sony-4k": {
