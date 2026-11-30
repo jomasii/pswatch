@@ -1,15 +1,7 @@
 {
- "fetched_at": "2026-11-30T18:27:34.150786+00:00",
- "runs": 150,
+ "fetched_at": "2026-11-30T19:33:39.283896+00:00",
+ "runs": 151,
  "offers": [
-  {
-   "model": "slim_digital",
-   "price": "5599.0",
-   "url": "https://www.mercadolivre.com.br/console-playstation-5-slim-digital-pacote-astro-bot-e-gran-turismo-7-branco/p/MLB57081243",
-   "bundle": true,
-   "title": "Console PlayStation 5 Slim Digital - Pacote Astro Bot e Gran Turismo 7 - Branco",
-   "promo": ""
-  },
   {
    "model": "slim_digital",
    "price": "5800.0",
@@ -20,7 +12,7 @@
   },
   {
    "model": "slim_disc",
-   "price": "6970.0",
+   "price": "6950.0",
    "url": "https://www.mercadolivre.com.br/console-sony-playstation-5-edicao-slim-disk-1tb-branco/p/MLB52897777",
    "bundle": false,
    "title": "Console Sony Playstation 5 Edição Slim Disk 1tb Branco",
