@@ -49,7 +49,7 @@
    "alerted": false
   },
   "buscape:console-playstation-5-slim-1tb-sony-4k-hdr": {
-   "failing_since": "2026-12-01T20:16:18.994887+00:00",
+   "failing_since": null,
    "alerted": false
   },
   "buscape:console-playstation-5-slim-825gb-sony-4k": {
@@ -57,7 +57,7 @@
    "alerted": false
   },
   "buscape:pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k": {
-   "failing_since": "2026-12-01T20:16:18.994887+00:00",
+   "failing_since": null,
    "alerted": false
   },
   "buscape:console-playstation-5-slim-1-tb-sony-4k": {
