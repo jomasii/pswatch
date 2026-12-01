@@ -1,17 +1,6 @@
 {
- "checked_at": "2026-12-01T22:04:41.306985+00:00",
+ "checked_at": "2026-12-01T22:10:54.288317+00:00",
  "offers": [
-  {
-   "model": "slim_digital",
-   "store": "amazon",
-   "price": "4315.52",
-   "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k?highlightedItemId=1524764018",
-   "bundle": true,
-   "title": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7",
-   "promo": "",
-   "source": "zoom",
-   "since": "2026-12-01T20:39:39.580606+00:00"
-  },
   {
    "model": "slim_digital",
    "store": "kabum",
@@ -25,6 +14,17 @@
   },
   {
    "model": "slim_digital",
+   "store": "amazon",
+   "price": "4399",
+   "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k?highlightedItemId=1524764018",
+   "bundle": true,
+   "title": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7",
+   "promo": "",
+   "source": "zoom",
+   "since": "2026-12-01T22:10:54.288317+00:00"
+  },
+  {
+   "model": "slim_digital",
    "store": "kabum",
    "price": "4399",
    "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k?highlightedItemId=1530728278",
@@ -32,7 +32,7 @@
    "title": "Console Sony PlayStation 5, Edição Digital, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T22:04:41.306985+00:00"
+   "since": "2026-12-01T22:10:54.288317+00:00"
   },
   {
    "model": "slim_digital",
@@ -43,7 +43,7 @@
    "title": "PlayStation®5 Slim Edição Digital",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T22:04:41.306985+00:00"
+   "since": "2026-12-01T22:10:54.288317+00:00"
   },
   {
    "model": "slim_disc",
@@ -76,7 +76,7 @@
    "title": "Console Playstation 5 Slim Disk + Controle DualSense lacrado",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T22:04:41.306985+00:00"
+   "since": "2026-12-01T22:10:54.288317+00:00"
   },
   {
    "model": "slim_disc",
@@ -93,12 +93,12 @@
    "model": "slim_disc",
    "store": "amazon",
    "price": "5799.9",
-   "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-1-tb-sony-4k?highlightedItemId=1535140318",
+   "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-1-tb-sony-4k?highlightedItemId=1276737335",
    "bundle": true,
    "title": "PlayStation®5 Slim Disk + 2 Jogos",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T22:04:41.306985+00:00"
+   "since": "2026-12-01T22:10:54.288317+00:00"
   }
  ]
 }
