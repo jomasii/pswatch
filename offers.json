@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T11:59:02.410555+00:00",
+ "checked_at": "2026-12-01T12:01:47.527116+00:00",
  "offers": [
   {
    "model": "slim_digital",
@@ -16,9 +16,9 @@
    "model": "slim_digital",
    "store": "kabum",
    "price": "4249",
-   "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k?highlightedItemId=1547454661",
+   "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k?highlightedItemId=1530728278",
    "bundle": true,
-   "title": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
+   "title": "Console Sony PlayStation 5, Edição Digital, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais",
    "promo": "",
    "source": "zoom",
    "since": "2026-12-01T11:22:35.917538+00:00"
@@ -32,7 +32,7 @@
    "title": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T11:59:02.410555+00:00"
+   "since": "2026-12-01T12:01:47.527116+00:00"
   },
   {
    "model": "slim_digital",
@@ -43,7 +43,7 @@
    "title": "PlayStation®5 Slim Edição Digital",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T11:59:02.410555+00:00"
+   "since": "2026-12-01T12:01:47.527116+00:00"
   },
   {
    "model": "slim_disc",
@@ -76,7 +76,7 @@
    "title": "Console Playstation 5 Slim Disk + Controle DualSense lacrado",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T11:59:02.410555+00:00"
+   "since": "2026-12-01T12:01:47.527116+00:00"
   },
   {
    "model": "slim_disc",
@@ -87,7 +87,7 @@
    "title": "PlayStation®5 Slim Disk + 2 Jogos",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T11:59:02.410555+00:00"
+   "since": "2026-12-01T12:01:47.527116+00:00"
   },
   {
    "model": "slim_digital",
@@ -120,7 +120,7 @@
    "title": "PlayStation®5 Slim Disk + 2 Jogos",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T11:59:02.410555+00:00"
+   "since": "2026-12-01T12:01:47.527116+00:00"
   }
  ]
 }
