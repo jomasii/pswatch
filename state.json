@@ -53,7 +53,7 @@
    "alerted": false
   },
   "buscape:console-playstation-5-slim-825gb-sony-4k": {
-   "failing_since": null,
+   "failing_since": "2026-12-01T15:34:16.523907+00:00",
    "alerted": false
   },
   "buscape:pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k": {
@@ -61,7 +61,7 @@
    "alerted": false
   },
   "buscape:console-playstation-5-slim-1-tb-sony-4k": {
-   "failing_since": "2026-12-01T15:32:44.389131+00:00",
+   "failing_since": null,
    "alerted": false
   },
   "buscape:playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7": {
