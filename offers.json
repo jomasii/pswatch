@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T20:56:18.032287+00:00",
+ "checked_at": "2026-12-01T20:57:19.251365+00:00",
  "offers": [
   {
    "model": "slim_digital",
@@ -32,18 +32,18 @@
    "title": "Console Sony PlayStation 5, Edição Digital, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T20:56:18.032287+00:00"
+   "since": "2026-12-01T20:57:19.251365+00:00"
   },
   {
    "model": "slim_digital",
    "store": "amazon",
    "price": "4482.14",
-   "url": "https://www.buscape.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k?highlightedItemId=1238408374",
+   "url": "https://www.zoom.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k?highlightedItemId=1238408374",
    "bundle": false,
    "title": "PlayStation®5 Slim Edição Digital",
    "promo": "",
-   "source": "buscape",
-   "since": "2026-12-01T20:56:18.032287+00:00"
+   "source": "zoom",
+   "since": "2026-12-01T20:57:19.251365+00:00"
   },
   {
    "model": "slim_disc",
@@ -68,17 +68,6 @@
    "since": "2026-12-01T11:29:54.631297+00:00"
   },
   {
-   "model": "slim_digital",
-   "store": "amazon",
-   "price": "4737.14",
-   "url": "https://www.zoom.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k?highlightedItemId=1238408374",
-   "bundle": false,
-   "title": "PlayStation®5 Slim Edição Digital",
-   "promo": "",
-   "source": "zoom",
-   "since": "2026-12-01T20:56:18.032287+00:00"
-  },
-  {
    "model": "slim_disc",
    "store": "amazon",
    "price": "5224.9",
@@ -87,7 +76,7 @@
    "title": "Console Playstation 5 Slim Disk + Controle DualSense lacrado",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T20:56:18.032287+00:00"
+   "since": "2026-12-01T20:57:19.251365+00:00"
   },
   {
    "model": "slim_disc",
@@ -98,7 +87,7 @@
    "title": "PlayStation®5 Slim Disk + 2 Jogos",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T20:56:18.032287+00:00"
+   "since": "2026-12-01T20:57:19.251365+00:00"
   },
   {
    "model": "slim_disc",
@@ -120,7 +109,7 @@
    "title": "PlayStation®5 Slim Disk + 2 Jogos",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T20:56:18.032287+00:00"
+   "since": "2026-12-01T20:57:19.251365+00:00"
   }
  ]
 }
