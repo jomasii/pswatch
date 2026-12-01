@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T13:14:38.422523+00:00",
+ "checked_at": "2026-12-01T13:17:22.835510+00:00",
  "offers": [
   {
    "model": "slim_digital",
@@ -32,18 +32,18 @@
    "title": "Console Sony PlayStation 5, Edição Digital, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T13:14:38.422523+00:00"
+   "since": "2026-12-01T13:17:22.835510+00:00"
   },
   {
    "model": "slim_digital",
    "store": "amazon",
    "price": "4492.14",
-   "url": "https://www.zoom.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k?highlightedItemId=1238408374",
+   "url": "https://www.buscape.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k?highlightedItemId=1238408374",
    "bundle": false,
    "title": "PlayStation®5 Slim Edição Digital",
    "promo": "",
-   "source": "zoom",
-   "since": "2026-12-01T13:14:38.422523+00:00"
+   "source": "buscape",
+   "since": "2026-12-01T13:17:22.835510+00:00"
   },
   {
    "model": "slim_disc",
@@ -69,6 +69,17 @@
   },
   {
    "model": "slim_digital",
+   "store": "amazon",
+   "price": "4737.14",
+   "url": "https://www.zoom.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k?highlightedItemId=1238408374",
+   "bundle": false,
+   "title": "PlayStation®5 Slim Edição Digital",
+   "promo": "",
+   "source": "zoom",
+   "since": "2026-12-01T13:17:22.835510+00:00"
+  },
+  {
+   "model": "slim_digital",
    "store": "magazine luiza",
    "price": "5079.62",
    "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k?highlightedItemId=1574463275",
@@ -87,7 +98,7 @@
    "title": "Console Playstation 5 Slim Disk + Controle DualSense lacrado",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T13:14:38.422523+00:00"
+   "since": "2026-12-01T13:17:22.835510+00:00"
   },
   {
    "model": "slim_disc",
@@ -98,18 +109,18 @@
    "title": "PlayStation®5 Slim Disk + 2 Jogos",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T13:14:38.422523+00:00"
+   "since": "2026-12-01T13:17:22.835510+00:00"
   },
   {
    "model": "slim_disc",
    "store": "magazine luiza",
-   "price": "5403.85",
+   "price": "5380.85",
    "url": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7?highlightedItemId=1530803278",
    "bundle": false,
    "title": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Se",
    "promo": "",
    "source": "zoom",
-   "since": "2026-11-29T16:41:13.373358+00:00"
+   "since": "2026-12-01T13:17:22.835510+00:00"
   },
   {
    "model": "slim_disc",
@@ -120,7 +131,7 @@
    "title": "PlayStation®5 Slim Disk + 2 Jogos",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-01T13:14:38.422523+00:00"
+   "since": "2026-12-01T13:17:22.835510+00:00"
   }
  ]
 }
