@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02T00:06:06.859944+00:00",
+ "checked_at": "2026-12-02T00:07:00.472327+00:00",
  "offers": [
   {
    "model": "slim_digital",
@@ -15,13 +15,24 @@
   {
    "model": "slim_digital",
    "store": "kabum",
+   "price": "4370.07",
+   "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k?highlightedItemId=1574164149",
+   "bundle": false,
+   "title": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
+   "promo": "",
+   "source": "zoom",
+   "since": "2026-12-02T00:07:00.472327+00:00"
+  },
+  {
+   "model": "slim_digital",
+   "store": "kabum",
    "price": "4399",
    "url": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k?highlightedItemId=1530728278",
    "bundle": true,
    "title": "Console Sony PlayStation 5, Edição Digital, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-02T00:06:06.859944+00:00"
+   "since": "2026-12-02T00:07:00.472327+00:00"
   },
   {
    "model": "slim_digital",
@@ -32,7 +43,7 @@
    "title": "PlayStation®5 Slim Edição Digital",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-02T00:06:06.859944+00:00"
+   "since": "2026-12-02T00:07:00.472327+00:00"
   },
   {
    "model": "slim_disc",
@@ -65,7 +76,7 @@
    "title": "Console Playstation 5 Slim Disk + Controle DualSense lacrado",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-02T00:06:06.859944+00:00"
+   "since": "2026-12-02T00:07:00.472327+00:00"
   },
   {
    "model": "slim_disc",
@@ -87,7 +98,7 @@
    "title": "PlayStation®5 Slim Disk + 2 Jogos",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-02T00:06:06.859944+00:00"
+   "since": "2026-12-02T00:07:00.472327+00:00"
   }
  ]
 }
