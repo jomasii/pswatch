@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02T00:34:43.055026+00:00",
+ "checked_at": "2026-12-02T00:38:39.199446+00:00",
  "offers": [
   {
    "model": "slim_digital",
@@ -24,6 +24,17 @@
    "since": "2026-12-02T00:30:03.128004+00:00"
   },
   {
+   "model": "slim_digital",
+   "store": "amazon",
+   "price": "4482.14",
+   "url": "https://www.zoom.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k?highlightedItemId=1238408374",
+   "bundle": false,
+   "title": "PlayStation®5 Slim Edição Digital",
+   "promo": "",
+   "source": "zoom",
+   "since": "2026-12-02T00:38:39.199446+00:00"
+  },
+  {
    "model": "slim_disc",
    "store": "amazon",
    "price": "4679",
@@ -46,17 +57,6 @@
    "since": "2026-12-01T11:29:54.631297+00:00"
   },
   {
-   "model": "slim_digital",
-   "store": "amazon",
-   "price": "4737.14",
-   "url": "https://www.zoom.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k?highlightedItemId=1238408374",
-   "bundle": false,
-   "title": "PlayStation®5 Slim Edição Digital",
-   "promo": "",
-   "source": "zoom",
-   "since": "2026-12-02T00:34:43.055026+00:00"
-  },
-  {
    "model": "slim_disc",
    "store": "amazon",
    "price": "5224.9",
@@ -65,7 +65,7 @@
    "title": "Console Playstation 5 Slim Disk + Controle DualSense lacrado",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-02T00:34:43.055026+00:00"
+   "since": "2026-12-02T00:38:39.199446+00:00"
   },
   {
    "model": "slim_disc",
@@ -87,7 +87,7 @@
    "title": "PlayStation®5 Slim Disk + 2 Jogos",
    "promo": "",
    "source": "zoom",
-   "since": "2026-12-02T00:34:43.055026+00:00"
+   "since": "2026-12-02T00:38:39.199446+00:00"
   }
  ]
 }
