@@ -29,8 +29,8 @@
    "alerted": false
   },
   "zoom:console-playstation-5-slim-825gb-sony-4k": {
-   "failing_since": "2026-12-02T00:30:03.128004+00:00",
-   "alerted": true
+   "failing_since": null,
+   "alerted": false
   },
   "zoom:pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k": {
    "failing_since": null,
